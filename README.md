@@ -1,6 +1,6 @@
 # Summon Night: Swordcraft Story 2 | Español latino
 
-Parche de traducción no oficial para Game Boy Advance. **Versión pública `v1.0`
+Parche de traducción no oficial para Game Boy Advance. **Versión pública v1.0**
 
 ## Descarga e instalación
 
