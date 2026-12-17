@@ -20,8 +20,6 @@ Consulta [LEEME.txt](LEEME.txt) para verificar las sumas SHA-256.
 
 ## Estado de las pruebas
 
-Revisión Bahía: se corrigieron dos fichas del Espadachín Negro y dos frases de Nina que se comparten entre Aera y Edgar. Ambos vencieron a Aqua Element en mGBA; todavía faltan las dos partidas hasta los créditos.
-
 El parche se reconstruyó y verificó byte por byte. La prueba rápida en mGBA cubrió ocho escenarios. Los recorridos de Aera y Edgar hasta los créditos siguen pendientes de verificación completa.
 
 ## Primera entrega: Summon Night: Swordcraft Story
