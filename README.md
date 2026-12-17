@@ -24,6 +24,6 @@ Revisión Bahía: se corrigieron dos fichas del Espadachín Negro y dos frases d
 
 El parche se reconstruyó y verificó byte por byte. La prueba rápida en mGBA cubrió ocho escenarios. Los recorridos de Aera y Edgar hasta los créditos siguen pendientes de verificación completa.
 
-## Primera entrega
+## Primera entrega: Summon Night: Swordcraft Story
 
 ¿Quieres jugar la primera entrega? [Summon Night: Swordcraft Story en español de España, por Jaliten_Pixel](https://github.com/jalitenpixel/summon-night-swordcraft-story-es). Es una traducción independiente: su parche es para el primer juego, no para esta secuela.
