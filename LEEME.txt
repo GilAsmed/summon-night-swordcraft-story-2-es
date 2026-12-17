@@ -1,0 +1,30 @@
+Summon Night: Swordcraft Story 2 | Español latino
+================================================
+
+Parche de traducción no oficial. Versión preliminar para revisión.
+No incluye el juego, archivos de guardado ni estados del emulador.
+
+ROM compatible: edición de EE. UU. para Game Boy Advance (código BSKE).
+Tamaño: 16 777 216 bytes (16 MiB).
+SHA-1: CBC4382B1FFF2E1B2D3112AE8FBF290AEC662121.
+
+1. Conserva una copia limpia de la ROM y respalda tus partidas.
+2. Aplica el IPS a la copia limpia con Floating IPS o ROM Patcher JS.
+   No apliques este parche encima de otra traducción o modificación.
+3. Guarda la ROM traducida con otro nombre y ábrela en tu emulador.
+4. Si migras una partida, usa el guardado normal, no un estado rápido
+   de otra versión. El guardado debe coincidir con el nombre de la ROM.
+
+Verificación
+------------
+SHA-256 ROM original, USA BSKE: e267f052a3f138534f198bd33992d640568f80bf807e322c85c7b4cf6dd504ac
+SHA-256 parche IPS: 7caea21838b150ea9eecea54540fd776faed669c798a0a1e8f74b402a13ba0fd
+SHA-256 ROM traducida: 307103a2dde78c038e15969b6d928134a1594670266c7413cc31c49c15dfa5f4
+
+Comprobaciones de esta compilación
+================================
+
+• El parche reproduce exactamente la compilación española verificada.
+• 972 bloques de guion leídos; 41174 cadenas enmarcadas, 39921 con texto binario modificado. Los nombres, voces cortas y pausas pueden quedar iguales.
+• 37754 fotogramas de estrés en 8 escenarios, sin bloqueos observados. La misma secuencia tras recargar el estado produjo la misma pantalla en los ocho.
+• Llegadas a los créditos comprobadas: 0 de 2 (ninguna todavía). La prueba rápida no sustituye un recorrido completo.
