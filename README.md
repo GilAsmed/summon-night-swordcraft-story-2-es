@@ -8,10 +8,13 @@ Descarga `Summon Night - Swordcraft Story 2 (ES).zip` desde [Releases](../../rel
 
 ### Cómo aplicar el parche
 
-1. Descarga y descomprime el ZIP de esta versión. Dentro encontrarás el archivo `Swordcraft_Story_2_BSKE_Espanol_Latino.ips`.
-2. Prepara una **copia limpia** de *Summon Night: Swordcraft Story 2* (EE. UU., GBA, código `BSKE`, 16 MiB). Su SHA-1 debe ser `CBC4382B1FFF2E1B2D3112AE8FBF290AEC662121`. No apliques el IPS sobre una ROM ya modificada.
-3. En Floating IPS, elige **Apply Patch**, selecciona el `.ips` y después la ROM original. Si usas ROM Patcher JS, carga la ROM y el IPS en sus campos respectivos y pulsa **Apply patch**.
-4. Guarda el resultado con otro nombre, por ejemplo `Swordcraft Story 2 (ES).gba`, y ábrelo en mGBA. Conserva la ROM original. Para recuperar tu partida, usa una copia del guardado normal con el mismo nombre base que la ROM nueva, no un estado rápido de otra versión.
+1. Comprueba que tu ROM original de *Summon Night: Swordcraft Story 2* es la edición de EE. UU. para GBA (`BSKE`), pesa **16 MiB (16 777 216 bytes)** y tiene el CRC32 `1EAC1F48`.
+2. Abre un parcheador compatible con IPS: **Rom Patcher JS** (en el navegador, también en móvil), **Lunar IPS** o **Floating IPS**.
+3. Descomprime el ZIP y selecciona tu ROM original y el parche `Swordcraft_Story_2_BSKE_Espanol_Latino.ips`. Si usas Lunar IPS o Floating IPS, elige primero **Apply IPS Patch** o **Apply Patch**, respectivamente.
+4. Aplica el parche y guarda el resultado como un archivo `.gba` nuevo. No sobrescribas la ROM original.
+5. Comprueba que la ROM traducida pesa **16 MiB (16 777 216 bytes)** y tiene el CRC32 `E88AD1FB`. Luego puedes abrirla en mGBA.
+
+Usa siempre una copia limpia de la ROM, sin otros parches, y respalda tus partidas.
 
 Consulta [LEEME.txt](LEEME.txt) para verificar las sumas SHA-256.
 
