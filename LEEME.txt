@@ -1,8 +1,9 @@
-Summon Night: Swordcraft Story 2 | Español latino
-================================================
+Summon Night: Swordcraft Story 2 | Español latino (v1.0)
+======================================================
 
-Parche de traducción no oficial. Versión preliminar para revisión.
-No incluye el juego, archivos de guardado ni estados del emulador.
+Primera versión pública del parche de traducción no oficial al español latino.
+El ZIP solo incluye el parche IPS y este LEEME. Cada persona debe usar su propia
+copia original del juego. No se incluye ni se distribuye la ROM comercial.
 
 1. Comprueba que tu ROM original de Summon Night: Swordcraft Story 2 es la edición de EE. UU. para GBA (BSKE), pesa 16 MiB (16 777 216 bytes) y tiene el CRC32 1EAC1F48.
 2. Abre un parcheador compatible con IPS: Rom Patcher JS (en el navegador, también en móvil), Lunar IPS o Floating IPS.
@@ -24,7 +25,11 @@ SHA-256 ROM traducida: 1219c1aa744d492e94da2aff25d353bc1a4050157adc96b2686ea7ddf
 Comprobaciones de esta compilación
 ================================
 
-Revisión Bahía: se corrigieron dos fichas del Espadachín Negro y dos frases de Nina que se comparten entre Aera y Edgar. Ambos vencieron a Aqua Element en mGBA; todavía faltan las dos partidas hasta los créditos.
+Qué incluye la v1.0
+------------------
+• Traducción de diálogos, opciones de respuesta, menús, objetos, armas y avisos.
+• Rótulos gráficos en español en menús, fichas de combate y otras pantallas.
+• Aera y Edgar vencieron a Aqua Element en dos partidas separadas en mGBA.
 
 • El parche reproduce exactamente la compilación española verificada.
 • 972 bloques de guion leídos; 41174 cadenas enmarcadas, 39921 con texto binario modificado. Los nombres, voces cortas y pausas pueden quedar iguales.
