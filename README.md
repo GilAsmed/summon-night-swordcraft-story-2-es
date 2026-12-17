@@ -1,10 +1,10 @@
 # Summon Night: Swordcraft Story 2 | Español latino
 
-Parche de traducción no oficial para Game Boy Advance. **Versión preliminar para revisión.**
+Parche de traducción no oficial para Game Boy Advance. **Versión pública `v1.0` (revisión Bahía).** Las pruebas con ambos protagonistas hasta los créditos siguen en curso.
 
 ## Descarga e instalación
 
-Descarga `Summon Night - Swordcraft Story 2 (ES).zip` desde [Releases](../../releases). El ZIP contiene el parche IPS y el instructivo de instalación en [LEEME.txt](LEEME.txt). **No se publicó ni se distribuye la ROM comercial.** Para aplicar el parche, cada persona debe tener su propia copia original del juego (GBA, edición de EE. UU., `BSKE`).
+Descarga `Summon Night - Swordcraft Story 2 (ES).zip` desde [Releases](../../releases). El ZIP contiene el parche IPS y el instructivo de instalación en [LEEME.txt](LEEME.txt). Descarga el ZIP del parche en **Assets**, no el archivo automático «Source code». **No se publicó ni se distribuye la ROM comercial.** Para aplicar el parche, cada persona debe tener su propia copia original del juego (GBA, edición de EE. UU., `BSKE`).
 
 ### Cómo aplicar el parche
 
