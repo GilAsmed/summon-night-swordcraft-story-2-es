@@ -4,16 +4,16 @@ Summon Night: Swordcraft Story 2 | Español latino
 Parche de traducción no oficial. Versión preliminar para revisión.
 No incluye el juego, archivos de guardado ni estados del emulador.
 
-ROM compatible: edición de EE. UU. para Game Boy Advance (código BSKE).
-Tamaño: 16 777 216 bytes (16 MiB).
-SHA-1: CBC4382B1FFF2E1B2D3112AE8FBF290AEC662121.
+1. Comprueba que tu ROM original de Summon Night: Swordcraft Story 2 es la edición de EE. UU. para GBA (BSKE), pesa 16 MiB (16 777 216 bytes) y tiene el CRC32 1EAC1F48.
+2. Abre un parcheador compatible con IPS: Rom Patcher JS (en el navegador, también en móvil), Lunar IPS o Floating IPS.
+3. Descomprime el ZIP y selecciona tu ROM original y el parche Swordcraft_Story_2_BSKE_Espanol_Latino.ips. Si usas Lunar IPS o Floating IPS, elige primero Apply IPS Patch o Apply Patch, respectivamente.
+4. Aplica el parche y guarda el resultado como un archivo .gba nuevo. No sobrescribas la ROM original.
+5. Comprueba que la ROM traducida pesa 16 MiB (16 777 216 bytes) y tiene el CRC32 E88AD1FB. Luego puedes abrirla en mGBA.
 
-1. Conserva una copia limpia de la ROM y respalda tus partidas.
-2. Aplica el IPS a la copia limpia con Floating IPS o ROM Patcher JS.
-   No apliques este parche encima de otra traducción o modificación.
-3. Guarda la ROM traducida con otro nombre y ábrela en tu emulador.
-4. Si migras una partida, usa el guardado normal, no un estado rápido
-   de otra versión. El guardado debe coincidir con el nombre de la ROM.
+Usa siempre una copia limpia de la ROM, sin otros parches, y respalda tus partidas.
+
+Para migrar una partida, usa una copia del guardado normal con el mismo nombre
+base de la ROM traducida. No reutilices estados rápidos de otras versiones.
 
 Verificación
 ------------
