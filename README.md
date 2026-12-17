@@ -12,13 +12,15 @@ Descarga `Summon Night - Swordcraft Story 2 (ES).zip` desde [Releases](../../rel
 2. Abre un parcheador compatible con IPS: **Rom Patcher JS** (en el navegador, también en móvil), **Lunar IPS** o **Floating IPS**.
 3. Descomprime el ZIP y selecciona tu ROM original y el parche `Swordcraft_Story_2_BSKE_Espanol_Latino.ips`. Si usas Lunar IPS o Floating IPS, elige primero **Apply IPS Patch** o **Apply Patch**, respectivamente.
 4. Aplica el parche y guarda el resultado como un archivo `.gba` nuevo. No sobrescribas la ROM original.
-5. Comprueba que la ROM traducida pesa **16 MiB (16 777 216 bytes)** y tiene el CRC32 `E88AD1FB`. Luego puedes abrirla en mGBA.
+5. Comprueba que la ROM traducida pesa **16 MiB (16 777 216 bytes)** y tiene el CRC32 `4ADDC0BB`. Luego puedes abrirla en mGBA.
 
 Usa siempre una copia limpia de la ROM, sin otros parches, y respalda tus partidas.
 
 Consulta [LEEME.txt](LEEME.txt) para verificar las sumas SHA-256.
 
 ## Estado de las pruebas
+
+Revisión Bahía: se corrigieron dos fichas del Espadachín Negro y dos frases de Nina que se comparten entre Aera y Edgar. Ambos vencieron a Aqua Element en mGBA; todavía faltan las dos partidas hasta los créditos.
 
 El parche se reconstruyó y verificó byte por byte. La prueba rápida en mGBA cubrió ocho escenarios. Los recorridos de Aera y Edgar hasta los créditos siguen pendientes de verificación completa.
 
