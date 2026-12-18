@@ -5,6 +5,7 @@ Parche de traducción al español **no oficial** para el juego; Summon Night: Sw
 ## Descarga e instalación
 
 Descarga [Summon.Night.-.Swordcraft.Story.2.ES.zip](https://github.com/GilAsmed/summon-night-swordcraft-story-2-es/releases/download/v1.0/Summon.Night.-.Swordcraft.Story.2.ES.zip) desde los **Assets** de la release v1.0, no el archivo automático «Source code». El ZIP incluye el parche IPS, las instrucciones (`LEEME.txt`), las sumas de verificación (`SUMAS.txt`) y un aplicador opcional para Python 3.
+
 **No se publicó ni se distribuye la ROM comercial.** Para aplicar el parche, cada persona debe tener su propia copia original del juego (GBA, edición de EE. UU., `BSKE`).
 
 ### Cómo aplicar el parche
