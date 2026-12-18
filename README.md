@@ -22,8 +22,6 @@ Para verificar el ZIP actual, usa `SUMAS.txt`, incluido en la descarga. Las nota
 
 Se completó la historia principal en español latino con **Aera y Edgar**, en dos partidas separadas en mGBA. Ambos recorridos llegaron a los créditos completos y desbloquearon el posjuego, sin bloqueos que impidieran avanzar.
 
-También se volvieron a probar ambos desenlaces con el parche de esta descarga. Al aplicar el IPS a la ROM original limpia, el resultado coincidió byte por byte con la versión verificada.
-
 ## Primera entrega: Summon Night: Swordcraft Story
 
 ¿Quieres jugar la primera entrega? [Summon Night: Swordcraft Story en español de España, por Jaliten_Pixel](https://github.com/jalitenpixel/summon-night-swordcraft-story-es). Es una traducción independiente: su parche es para el primer juego, no para esta secuela.
